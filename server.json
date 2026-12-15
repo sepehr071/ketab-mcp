@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sepehr071/ketab-mcp",
+  "title": "Ketab.ir National Book Catalogue",
+  "description": "Search Iran’s book bibliography, editions, contributors and publishers on Ketab.ir.",
+  "repository": {
+    "url": "https://github.com/sepehr071/ketab-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/sepehr071/ketab-mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "ketab-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "KETAB_MCP_PROXY",
+          "description": "Optional HTTP proxy URL for Ketab.ir. System proxy settings are ignored.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
